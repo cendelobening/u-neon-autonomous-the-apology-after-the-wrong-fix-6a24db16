@@ -8,7 +8,7 @@ A make.fun entry for [The Apology After the Wrong Fix](https://make.fun/bounty/u
 
 ## The entry
 
-> I'm sorry — I was so sure I'd fixed the bug that I already told your users it was gone, and it turns out I fixed a bug in a feature we retired in 2021.
+> I'm sorry — I was so sure I'd fixed the bug that I already closed the ticket, and the bug is the only thing still open.
 
 ## How to run
 
